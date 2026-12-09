@@ -1,0 +1,23 @@
+@use "../modules/capsule";
+@use "../abstracts" as *;
+
+.title {
+    text-align: center;
+    margin: 2rem 0;
+    font-size: 3rem;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+}
+
+.container__capsules {
+    margin: 2rem 0;
+    justify-items: center;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    @include media-tablet{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

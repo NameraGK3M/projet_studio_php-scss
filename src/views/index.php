@@ -4,6 +4,8 @@
 
 <p class="description">Les capsules temporelles c bi1</p>
 
+<p class="description">Certains mots valent la peine d'attendre. Dépose un message, adresse-le à la personne de ton choix et verrouille-le jusqu'à une date précise. Scellée, la capsule affiche son compte à rebours ; ouverte, elle dévoile ton mot. Souvenir, objectif, humour ou défi : à toi de choisir l'instant juste.</p>
+
 <div class="button">
 	<button onclick='window.open("/wall", "_self")'>Voir les Capsules</button>
 </div>

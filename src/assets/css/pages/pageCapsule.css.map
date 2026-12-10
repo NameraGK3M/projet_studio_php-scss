@@ -1,1 +1,1 @@
-{"version":3,"sourceRoot":"","sources":["../../scss/pages/pageCapsule.scss","../../scss/abstracts/_mixins.scss"],"names":[],"mappings":"AAEA;EACI;EACA;EACA;;;AAGJ;EACI;;;AAGJ;EACI;EACA;EACA;;ACIA;EDPJ;IAKQ;IACA;;;;AAIR;EACI;EACA;;;AAGJ;EACI","file":"pageCapsule.css"}
+{"version":3,"sourceRoot":"","sources":["../../scss/pages/pageCapsule.scss","../../scss/abstracts/_mixins.scss"],"names":[],"mappings":"AAEA;EACI;EACA;EACA;;;AAGJ;EACI;;;AAGJ;EACI;EACA;EACA;EACA;;ACGA;EDPJ;IAMQ;IACA;;;;AAIR;EACI;EACA;;ACNA;EDIJ;IAIQ;IACA;;;;AAIR;EACI","file":"pageCapsule.css"}

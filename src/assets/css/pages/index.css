@@ -6,9 +6,14 @@
 
 .description {
   text-align: center;
-  margin: 0 1rem;
+  margin: 0 2rem;
   font-size: 2rem;
   margin-bottom: 2rem;
+}
+@media (min-width: 426px) {
+  .description {
+    margin: 3rem;
+  }
 }
 
 .button {

@@ -1,13 +1,18 @@
 <?php
 
 use Models\Capsule;
+
 $capsuleModel = new Capsule();
-$capsules = $capsuleModel->getAllCapsules();
+$themes = $capsuleModel->getThemes();
 
-$path = $_SERVER['REDIRECT_URL'];
-$capsuleName = explode('/', $path)[2];
+$id = $_GET['id'] ?? 0;
 
-$capsule = $capsuleModel->getTitre($capsuleName);
+if ($id == 0) {
+    renderView('404');
+    exit;
+}
+
+$capsule = $capsuleModel->getById(intval($id));
 
 if ($capsule == null) {
     renderView('404');
@@ -15,7 +20,7 @@ if ($capsule == null) {
 }
 
 renderView('capsule', [
-    'capsules' => $capsules
+    'capsule' => $capsule,
+    'themes' => $themes
 ])
-
 ?>

@@ -8,6 +8,10 @@
 	<button onclick='window.open("/wall", "_self")'>Voir les Capsules</button>
 </div>
 
+<div class="button index">
+	<button onclick='window.open("/add", "_self")'>Créer votre propre capsule</button>
+</div>
+
 <?php
 renderTemplate('default', [
 	'title' => 'Acceuil',

@@ -5,12 +5,13 @@
 <div class="container__capsules">
     <?php foreach ($capsules as $capsule) {
         renderTemplate('tempCapsule', [
-            'capsule' => $capsule
+            'capsule' => $capsule,
+			'themes' => $themes,
         ]);
 	}?>
 </div>
 
-<div class="button">
+<div class="button accueil">
 	<button onclick='window.open("/index", "_self")'>Retour à l'accueil</button>
 </div>
 

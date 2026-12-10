@@ -1,15 +1,23 @@
 @use "../abstracts/variables" as *;
 
 .card__capsule {
+    width: 75%;
     background-color: $backgroundCards;
     margin: 2rem 0;
+    padding: 1rem;
+    border-radius: 10px;
+
+    p {
+        margin-bottom: 1rem;
+        font-size: 1.25rem;
+    }
 
     .tag-fermer {
-        background-color: rgb(160, 0, 0);
+        background-color: $close;
         padding: 0.3em;
     }
     .tag-ouvert {
-        background-color: rgb(0, 160, 72);
+        background-color: $open;
         padding: 0.3em;
     }
 }

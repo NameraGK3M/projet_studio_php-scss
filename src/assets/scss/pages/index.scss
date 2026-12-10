@@ -7,11 +7,19 @@
 .description {
     text-align: center;
     margin: 0 1rem;
-    font-size: 1rem;
+    font-size: 2rem;
     margin-bottom: 2rem;
 }
 
 .button {
     display: flex;
     justify-content: center;
+}
+
+.index {
+    margin-top: 1.5rem;
+}
+
+button {
+    padding: 0.5rem;
 }

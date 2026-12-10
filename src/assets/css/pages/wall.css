@@ -1,6 +1,13 @@
 .card__capsule {
+  width: 75%;
   background-color: rgb(60, 60, 60);
   margin: 2rem 0;
+  padding: 1rem;
+  border-radius: 10px;
+}
+.card__capsule p {
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
 }
 .card__capsule .tag-fermer {
   background-color: rgb(160, 0, 0);
@@ -20,6 +27,14 @@
 .button {
   display: flex;
   justify-content: center;
+}
+
+.accueil {
+  margin-bottom: 3rem;
+}
+
+button {
+  padding: 0.5rem;
 }
 
 .container__capsules {
